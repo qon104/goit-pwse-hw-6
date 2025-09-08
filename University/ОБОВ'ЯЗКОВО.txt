@@ -1,0 +1,32 @@
+ВСЕ ЧЕРЕЗ GITBASH!!!!!!!!!!!!!!!!!
+
+
+# 1. Перейти в папку проєкту
+cd /d/Projects/University
+
+# 2. (Необов'язково) Створити віртуальне середовище
+python -m venv venv
+
+# 3. Активувати його
+source venv/Scripts/activate
+
+# 4. Встановити бібліотеку Faker
+pip install faker
+
+# 5. Створити базу даних
+python create_db.py
+
+# 6. Заповнити базу випадковими даними
+python seed_db.py
+
+# 7. Запустити основну програму
+python main.py
+Якщо не хочеш робити віртуальне середовище, то достатньо:
+
+bash
+Копировать код
+cd /d/Projects/University
+pip install faker
+python create_db.py
+python seed_db.py
+python main.py

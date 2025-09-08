@@ -1,0 +1,1 @@
+sqlite3 university.db < university.sql
